@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Open-Source Plastic Lab — a complete, open-source, off-grid-ready plastic processing facility. This is a **hardware/DIY project** (not a traditional software project) providing a 30-day modular build plan for collecting, cleaning, and processing forest plastic waste into valuable products. Licensed under the MIT License.
+Open-Source Plastic Lab — a complete, open-source, off-grid-ready plastic processing facility. This is a **hardware/DIY project** (not a traditional software project) providing a 30-day modular build plan for collecting, cleaning, and processing forest plastic waste into valuable products. Licensed under the CC0 1.0 Universal.
 
 **Cost:** $1,800-$2,750 (or $200-$400 with scrap salvage)
 
@@ -12,7 +12,7 @@ Open-Source Plastic Lab — a complete, open-source, off-grid-ready plastic proc
 open-source-plastic-lab/
 ├── README.md                              # Project overview and introduction
 ├── forest_plastic_lab.md                  # Complete 30-day build plan (primary guide)
-├── LICENSE                                # MIT License
+├── LICENSE                                # CC0 1.0 Universal
 ├── .gitignore
 ├── Docs/
 │   ├── method.md                          # Falsification loop + how to file a legacy entry
